@@ -1,0 +1,87 @@
+.cards {
+    width: calc(100vw - 30px);
+    height: calc(100vh - 108px);
+    gap: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 15px;
+}
+
+.cardWrapper {
+    width: calc(15% - 11.25px);
+    position: relative;
+}
+
+.card {
+    --hover: 0;
+    position: absolute;
+    width: 100%;
+    border-radius: 20px;
+    text-decoration: none;
+    color: black;
+    transition: 0.3s;
+}
+
+.card:hover {
+    --hover: 1;
+}
+
+/* .card.video {
+
+} */
+
+.card .record {
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: 5%;
+    width: 90%;
+    height: 90%;
+    aspect-ratio: 1;
+    transition: 0.3s;
+    transform: skewX(calc(-10deg * var(--hover))) translate(calc(10% * var(--hover)), calc(-15% * var(--hover)));
+}
+
+/* .card .record:hover {
+    top: -50%;
+} */
+
+.card .cover {
+    /* border-radius: 10px; */
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1;
+    
+    transform: translateY(calc(0.76% * var(--hover))) skewX(calc(-10deg * var(--hover))) translateX(calc(8.7% * var(--hover))) scaleY(calc(-1.52% * var(--hover) + 100%));
+    transition: 0.3s;
+}
+
+/* .card .cover:hover {
+    /* border-radius: 10px;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1;
+    transform: translateX(6.7%) rotateY(30deg) translateX(-6.7%);
+    transform: skewX(-10deg) translate(8.7%);
+} */
+
+.card .info {
+    display: flex;
+}
+
+.card .info .icon img {
+    width: 40px;
+    border-radius: 20px;
+    display: none;
+}
+
+.card .info .name {
+    display: none;
+}
+
+
+.card .info .title {
+    font-size: larger;
+    font-weight: 600;
+    line-height: 1.25em;
+}

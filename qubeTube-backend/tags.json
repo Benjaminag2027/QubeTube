@@ -1,0 +1,22 @@
+[
+  {
+    "id": "gaming",
+    "title": "Gaming",
+    "description": "The playing of computer or video games."
+  },
+  {
+    "id": "learning",
+    "title": "Learning",
+    "description": "The act or process of acquiring knowledge or skill."
+  },
+  {
+    "id": "courses",
+    "title": "Courses",
+    "description": "The advance or progression in a particular field."
+  },
+  {
+    "id": "podcasts",
+    "title": "Podcasts",
+    "description": "A digital audio, video file, or recording."
+  }
+]

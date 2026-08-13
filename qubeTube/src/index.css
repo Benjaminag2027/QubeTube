@@ -1,0 +1,13 @@
+.logo img, .logo svg {
+    height: 2em;
+    padding: 10px;
+}
+
+header {
+    top: 0;
+    position: fixed;
+}
+
+article {
+    margin-top: 52px;
+}

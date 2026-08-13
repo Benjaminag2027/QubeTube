@@ -1,0 +1,8 @@
+POST   http://localhost:3001/api/tags
+Content-Type: application/json
+
+{
+    "id": "Learning",
+    "description": "A way for a viewer"
+}
+
